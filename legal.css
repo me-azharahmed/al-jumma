@@ -79,3 +79,12 @@ th { color: var(--color-paper-2); font-weight: 600; background: var(--color-crea
 .footer p { margin: 0; }
 
 ::selection { background: var(--color-accent); color: var(--color-paper-2); }
+
+/* download page */
+.lead { font-size: var(--text-lg); color: var(--color-text-2); max-width: 36rem; }
+.small { font-size: var(--text-sm); color: var(--color-text-2); }
+.notice { border-left: 3px solid var(--color-accent-deep); background: var(--color-cream-2); padding: var(--space-md); margin: var(--space-lg) 0 var(--space-md); }
+.notice p { margin: 0; }
+.btn { display: inline-flex; align-items: center; min-height: 3rem; padding: var(--space-sm) var(--space-lg); border-radius: 999px; background: var(--color-paper); color: var(--color-ink); font-weight: 700; text-decoration: none; transition: background-color 160ms ease-out; }
+.btn:hover { background: var(--color-paper-2); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
