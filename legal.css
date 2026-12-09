@@ -88,3 +88,4 @@ th { color: var(--color-paper-2); font-weight: 600; background: var(--color-crea
 .btn { display: inline-flex; align-items: center; min-height: 3rem; padding: var(--space-sm) var(--space-lg); border-radius: 999px; background: var(--color-paper); color: var(--color-ink); font-weight: 700; text-decoration: none; transition: background-color 160ms ease-out; }
 .btn:hover { background: var(--color-paper-2); }
 .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.hash { overflow-wrap: anywhere; }
