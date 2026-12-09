@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.0.1",
   "downloadUrl": "https://github.com/me-azharahmed/al-jumma/releases/latest/download/al-jumma.apk",
-  "notes": ""
+  "notes": "The status bar now matches the app, and the app explains what to do on phones with an old Android System WebView."
 }
